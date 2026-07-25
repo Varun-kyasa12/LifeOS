@@ -1,0 +1,322 @@
+/* ==========================================
+   1. GOOGLE FONT
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+/* ==========================================
+   2. DESIGN TOKENS
+========================================== */
+
+:root{
+
+    /* Colors */
+
+    --bg-color:#F8FAFC;
+    --sidebar-bg:#111827;
+    --card-bg:#FFFFFF;
+
+    --primary:#2563EB;
+    --success:#22C55E;
+    --warning:#F59E0B;
+    --danger:#EF4444;
+
+    --text:#1F2937;
+    --text-light:#6B7280;
+    --border:#E5E7EB;
+
+    /* Border Radius */
+
+    --radius:12px;
+
+    /* Shadow */
+
+    --shadow:0 8px 20px rgba(0,0,0,.05);
+
+    /* Transition */
+
+    --transition:.3s ease;
+
+}
+
+
+/* ==========================================
+   3. CSS RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:var(--bg-color);
+    color:var(--text);
+
+}
+
+
+/* ==========================================
+   4. GLOBAL ELEMENTS
+========================================== */
+
+button{
+
+    font-family:inherit;
+    cursor:pointer;
+    border:none;
+    background:none;
+
+}
+
+a{
+
+    text-decoration:none;
+    color:inherit;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+
+
+/* ==========================================
+   5. APPLICATION LAYOUT
+========================================== */
+
+.app{
+
+    display:grid;
+
+    grid-template-columns:260px 1fr;
+
+    min-height:100vh;
+
+}
+
+
+/* ==========================================
+   6. SIDEBAR
+========================================== */
+
+.sidebar{
+
+    background:var(--sidebar-bg);
+
+    color:white;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    padding:30px;
+
+}
+
+.logo h1{
+
+    font-size:28px;
+    margin-bottom:10px;
+
+}
+
+.logo p{
+
+    font-size:14px;
+    color:#9CA3AF;
+
+}
+
+.sidebar-menu{
+
+    margin-top:50px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+}
+
+.nav-item{
+
+    color:white;
+
+    padding:14px 18px;
+
+    border-radius:var(--radius);
+
+    text-align:left;
+
+    transition:var(--transition);
+
+}
+
+.nav-item:hover{
+
+    background:rgba(255,255,255,.08);
+
+}
+
+.active{
+
+    background:var(--primary);
+
+}
+
+.sidebar-footer{
+
+    font-size:13px;
+
+    color:#D1D5DB;
+
+}
+
+.quote{
+
+    margin-bottom:15px;
+    line-height:1.6;
+
+}
+
+
+/* ==========================================
+   7. MAIN CONTENT
+========================================== */
+
+.main-content{
+
+    padding:35px;
+
+}
+
+
+/* ==========================================
+   8. HEADER
+========================================== */
+
+.top-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:40px;
+
+}
+
+.top-header h2{
+
+    font-size:30px;
+
+}
+
+.top-header p{
+
+    color:var(--text-light);
+
+    margin-top:5px;
+
+}
+
+.header-actions{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+.header-actions button{
+
+    width:48px;
+
+    height:48px;
+
+    background:white;
+
+    border-radius:50%;
+
+    box-shadow:var(--shadow);
+
+    font-size:20px;
+
+    transition:var(--transition);
+
+}
+
+.header-actions button:hover{
+
+    transform:translateY(-3px);
+
+}
+
+
+/* ==========================================
+   9. PAGE SECTIONS
+========================================== */
+
+.page{
+
+    display:none;
+
+}
+
+.active-page{
+
+    display:block;
+
+}
+
+.page h1{
+
+    font-size:34px;
+
+    margin-bottom:12px;
+
+}
+
+.page p{
+
+    color:var(--text-light);
+
+    font-size:16px;
+
+}
+
+
+/* ==========================================
+   10. RESPONSIVE
+========================================== */
+
+@media(max-width:900px){
+
+    .app{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .sidebar{
+
+        display:none;
+
+    }
+
+}
