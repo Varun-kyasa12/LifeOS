@@ -2,286 +2,572 @@
 <html lang="en">
 
 <head>
-
-    <!-- ===========================
-         Meta
-    ============================ -->
-
+    <!-- Meta -->
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>LifeOS</title>
 
     <!-- Google Font -->
-
-    <link rel="preconnect"
-          href="https://fonts.googleapis.com">
-
-    <link rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
           rel="stylesheet">
 
-    <!-- CSS -->
-
-    <link rel="stylesheet"
-          href="style.css">
-
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <!-- ===========================
-         Application
-    ============================ -->
+<div class="app">
 
-    <div class="app">
+    <!-- ======================================
+            SIDEBAR
+    ======================================= -->
 
-        <!-- ===========================
-             Sidebar
-        ============================ -->
+    <aside class="sidebar">
 
-        <aside class="sidebar">
+        <div class="logo">
 
-            <div class="logo">
+            <h1>LifeOS</h1>
 
-                <h1>🚀 LifeOS</h1>
+            <p>Your Personal Productivity OS</p>
 
-                <p>Your Personal Productivity OS</p>
+        </div>
 
-            </div>
+        <nav class="sidebar-menu">
 
-            <nav class="sidebar-menu">
+            <button class="nav-item active"
+                    data-page="dashboard">
 
-                <button class="nav-item active">
+                <i data-lucide="layout-dashboard"></i>
 
-                    🏠 Dashboard
+                <span>Dashboard</span>
 
-                </button>
+            </button>
 
-                <button class="nav-item">
+            <button class="nav-item"
+                    data-page="tasks">
 
-                    ✅ Tasks
+                <i data-lucide="check-square"></i>
 
-                </button>
+                <span>Tasks</span>
 
-                <button class="nav-item">
+            </button>
 
-                    🔥 Habits
+            <button class="nav-item"
+                    data-page="habits">
 
-                </button>
+                <i data-lucide="flame"></i>
 
-                <button class="nav-item">
+                <span>Habits</span>
 
-                    🎯 Goals
+            </button>
 
-                </button>
+            <button class="nav-item"
+                    data-page="goals">
 
-                <button class="nav-item">
+                <i data-lucide="target"></i>
 
-                    📊 Analytics
+                <span>Goals</span>
 
-                </button>
+            </button>
 
-                <button class="nav-item">
+            <button class="nav-item"
+                    data-page="analytics">
 
-                    ⚙ Settings
+                <i data-lucide="bar-chart-3"></i>
 
-                </button>
+                <span>Analytics</span>
 
-            </nav>
+            </button>
 
-            <div class="sidebar-footer">
+            <button class="nav-item"
+                    data-page="settings">
 
-                <p class="quote">
+                <i data-lucide="settings"></i>
 
-                    "Small progress is still progress."
+                <span>Settings</span>
 
-                </p>
+            </button>
 
-                <span>Version 1.0</span>
+        </nav>
 
-            </div>
+        <div class="sidebar-footer">
 
-        </aside>
+            <p>
+                Small progress is still progress.
+            </p>
 
-        <!-- ===========================
-             Main Content
-        ============================ -->
+            <span>LifeOS v1.0</span>
 
-        <main class="main-content">
+        </div>
 
-            <!-- ===========================
-                 Header
-            ============================ -->
+    </aside>
 
-            <header class="top-header">
+    <!-- ======================================
+                MAIN CONTENT
+    ======================================= -->
 
-                <div>
+    <main class="main-content">
 
-                    <h2 id="greeting">
+        <!-- Header -->
 
-                        Good Evening 👋
+        <header class="top-header">
 
-                    </h2>
+            <div>
 
-                    <p id="todayDate">
+                <h2 id="greeting">
 
-                        Friday, July 25
+                    Good Evening 👋
 
-                    </p>
+                </h2>
 
-                </div>
-
-                <div class="header-actions">
-
-                    <button>🔍</button>
-
-                    <button>🔔</button>
-
-                    <button>👤</button>
-
-                </div>
-
-            </header>
-
-            <!-- ===========================
-                 Dashboard
-            ============================ -->
-
-            <section id="dashboard"
-                     class="page active-page">
-
-                <h1>
-
-                    Today's Command Center
-
-                </h1>
-
-                <p>
+                <p id="todayDate">
 
                     Welcome back.
 
-                    Let's make today productive.
-
                 </p>
 
-            </section>
+            </div>
 
-            <!-- ===========================
-                 Tasks
-            ============================ -->
+            <div class="header-actions">
 
-            <section id="tasks"
-                     class="page">
+                <button>
 
-                <h1>
+                    <i data-lucide="search"></i>
 
-                    Tasks
+                </button>
 
-                </h1>
+                <button>
 
-                <p>
+                    <i data-lucide="bell"></i>
 
-                    Your task management workspace will appear here.
+                </button>
 
-                </p>
+                <button>
 
-            </section>
+                    <i data-lucide="user-circle-2"></i>
 
-            <!-- ===========================
-                 Habits
-            ============================ -->
+                </button>
 
-            <section id="habits"
-                     class="page">
+            </div>
 
-                <h1>
+        </header>
 
-                    Habits
+        <!-- ======================================
+                    DASHBOARD
+        ======================================= -->
 
-                </h1>
+       <!-- ======================================
+        DASHBOARD PAGE
+====================================== -->
 
-                <p>
+<section id="dashboard" class="page active-page">
 
-                    Build consistency every day.
+    <!-- Dashboard Header -->
 
-                </p>
+    <div class="dashboard-header">
 
-            </section>
+        <h1>Today's Command Center</h1>
 
-            <!-- ===========================
-                 Goals
-            ============================ -->
-
-            <section id="goals"
-                     class="page">
-
-                <h1>
-
-                    Goals
-
-                </h1>
-
-                <p>
-
-                    Turn ambitions into achievements.
-
-                </p>
-
-            </section>
-
-            <!-- ===========================
-                 Analytics
-            ============================ -->
-
-            <section id="analytics"
-                     class="page">
-
-                <h1>
-
-                    Analytics
-
-                </h1>
-
-                <p>
-
-                    Visualize your productivity.
-
-                </p>
-
-            </section>
-
-            <!-- ===========================
-                 Settings
-            ============================ -->
-
-            <section id="settings"
-                     class="page">
-
-                <h1>
-
-                    Settings
-
-                </h1>
-
-                <p>
-
-                    Personalize your LifeOS experience.
-
-                </p>
-
-            </section>
-
-        </main>
+        <p>
+            Welcome back! Here's an overview of your productivity today.
+        </p>
 
     </div>
 
-    <script src="script.js"></script>
+    <!-- Statistics Cards -->
+
+    <div class="stats-grid">
+
+        <div class="card stat-card">
+
+            <h3>Total Tasks</h3>
+
+            <h2 id="totalTasks">0</h2>
+
+            <span>Tasks Created</span>
+
+        </div>
+
+        <div class="card stat-card">
+
+            <h3>Completed</h3>
+
+            <h2 id="completedTasks">0</h2>
+
+            <span>Tasks Finished</span>
+
+        </div>
+
+        <div class="card stat-card">
+
+            <h3>Habits</h3>
+
+            <h2 id="totalHabits">0</h2>
+
+            <span>Active Habits</span>
+
+        </div>
+
+        <div class="card stat-card">
+
+            <h3>Goals</h3>
+
+            <h2 id="totalGoals">0</h2>
+
+            <span>Goals in Progress</span>
+
+        </div>
+
+    </div>
+
+    <!-- Dashboard Main Grid -->
+
+    <div class="dashboard-grid">
+
+        <!-- Today's Focus -->
+
+        <div class="card">
+
+            <h2>Today's Focus</h2>
+
+            <div class="focus-list">
+
+                <div class="focus-item">
+
+                    <span>📚</span>
+
+                    <span>Complete Java Assignment</span>
+
+                </div>
+
+                <div class="focus-item">
+
+                    <span>💻</span>
+
+                    <span>Practice LeetCode</span>
+
+                </div>
+
+                <div class="focus-item">
+
+                    <span>🏋️</span>
+
+                    <span>Gym Workout</span>
+
+                </div>
+
+                <div class="focus-item">
+
+                    <span>📖</span>
+
+                    <span>Revise DBMS</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Quick Actions -->
+
+        <div class="card">
+
+            <h2>Quick Actions</h2>
+
+            <div class="quick-actions">
+
+                <button class="primary-btn" id="quickAddTask">
+
+                    + Add Task
+
+                </button>
+
+                <button class="secondary-btn" id="quickAddHabit">
+
+                    + Add Habit
+
+                </button>
+
+                <button class="secondary-btn" id="quickAddGoal">
+
+                    + Add Goal
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Recent Activity -->
+
+    <div class="card activity-card">
+
+        <h2>Recent Activity</h2>
+
+        <div id="activityList" class="activity-list">
+
+            <div class="empty-message">
+
+                No activity yet.
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- ======================================
+        TASK MANAGEMENT PAGE
+====================================== -->
+
+<section id="tasks" class="page">
+
+    <!-- Page Header -->
+
+    <div class="page-header">
+
+        <h1>Task Management</h1>
+
+        <p>
+            Organize, prioritize, and complete your work efficiently.
+        </p>
+
+    </div>
+
+    <!-- Create Task Form -->
+
+    <div class="card">
+
+        <h2>Create New Task</h2>
+
+        <form id="taskForm" class="task-form">
+
+            <!-- Task Title -->
+
+            <div class="form-group">
+
+                <label for="taskTitle">Task Title</label>
+
+                <input
+                    type="text"
+                    id="taskTitle"
+                    placeholder="Enter task title..."
+                    required
+                >
+
+            </div>
+
+            <!-- Description -->
+
+            <div class="form-group">
+
+                <label for="taskDescription">Description</label>
+
+                <textarea
+                    id="taskDescription"
+                    placeholder="Describe your task..."
+                ></textarea>
+
+            </div>
+
+            <!-- Row -->
+
+            <div class="form-row">
+
+                <!-- Priority -->
+
+                <div class="form-group">
+
+                    <label for="taskPriority">Priority</label>
+
+                    <select id="taskPriority">
+
+                        <option value="Low">Low</option>
+
+                        <option value="Medium" selected>Medium</option>
+
+                        <option value="High">High</option>
+
+                    </select>
+
+                </div>
+
+                <!-- Category -->
+
+                <div class="form-group">
+
+                    <label for="taskCategory">Category</label>
+
+                    <select id="taskCategory">
+
+                        <option value="Personal">Personal</option>
+
+                        <option value="Work">Work</option>
+
+                        <option value="Study">Study</option>
+
+                        <option value="Health">Health</option>
+
+                        <option value="Other">Other</option>
+
+                    </select>
+
+                </div>
+
+                <!-- Due Date -->
+
+                <div class="form-group">
+
+                    <label for="taskDueDate">Due Date</label>
+
+                    <input
+                        type="date"
+                        id="taskDueDate"
+                    >
+
+                </div>
+
+            </div>
+
+            <button
+                type="submit"
+                class="primary-btn"
+                id="addTaskButton"
+            >
+                + Add Task
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- Toolbar -->
+
+    <div class="card">
+
+        <div class="task-toolbar">
+
+            <input
+                type="search"
+                id="taskSearch"
+                placeholder="Search tasks..."
+            >
+
+            <select id="taskFilter">
+
+                <option value="all">All Tasks</option>
+
+                <option value="pending">Pending</option>
+
+                <option value="completed">Completed</option>
+
+            </select>
+
+            <select id="taskSort">
+
+                <option value="newest">Newest First</option>
+
+                <option value="oldest">Oldest First</option>
+
+                <option value="priority">Priority</option>
+
+                <option value="dueDate">Due Date</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+    <!-- Task List -->
+
+    <div
+        id="taskList"
+        class="task-list"
+    >
+
+        <!-- Empty State -->
+
+        <div class="card empty-state">
+
+            <h2>No Tasks Yet</h2>
+
+            <p>
+                Create your first task to start managing your productivity.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- ======================================
+                    HABITS
+        ======================================= -->
+
+        <section id="habits"
+                 class="page">
+
+        </section>
+
+        <!-- ======================================
+                    GOALS
+        ======================================= -->
+
+        <section id="goals"
+                 class="page">
+
+        </section>
+
+        <!-- ======================================
+                    ANALYTICS
+        ======================================= -->
+
+        <section id="analytics"
+                 class="page">
+
+        </section>
+
+        <!-- ======================================
+                    SETTINGS
+        ======================================= -->
+
+        <section id="settings"
+                 class="page">
+
+        </section>
+
+    </main>
+
+</div>
+
+<!-- Lucide -->
+
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<!-- Core JS -->
+
+<script src="js/app.js"></script>
+
+<script src="js/navigation.js"></script>
+
+<script src="js/dashboard.js"></script>
+
+<script src="js/tasks.js"></script>
+
+<script src="js/storage.js"></script>
+
+<script src="js/utils.js"></script>
 
 </body>
 

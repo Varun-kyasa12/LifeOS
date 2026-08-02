@@ -1,0 +1,11 @@
+/* ==========================================
+   LIFEOS STYLESHEET
+   Master CSS File
+========================================== */
+
+@import url("variables.css");
+@import url("layout.css");
+@import url("sidebar.css");
+@import url("components.css");
+@import url("dashboard.css");
+@import url("tasks.css");

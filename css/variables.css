@@ -1,0 +1,44 @@
+/* ==========================================
+   DESIGN TOKENS
+========================================== */
+
+:root{
+
+    /* Colors */
+
+    --bg-color:#F8FAFC;
+    --sidebar-bg:#111827;
+    --card-bg:#FFFFFF;
+
+    --primary:#2563EB;
+    --primary-hover:#1D4ED8;
+
+    --success:#22C55E;
+    --warning:#F59E0B;
+    --danger:#EF4444;
+
+    --text:#1F2937;
+    --text-light:#6B7280;
+
+    --border:#E5E7EB;
+
+    /* Typography */
+
+    --font-family:'Poppins',sans-serif;
+
+    /* Radius */
+
+    --radius-sm:8px;
+    --radius-md:12px;
+    --radius-lg:16px;
+
+    /* Shadow */
+
+    --shadow-sm:0 2px 8px rgba(0,0,0,.05);
+    --shadow-md:0 8px 20px rgba(0,0,0,.08);
+
+    /* Animation */
+
+    --transition:.3s ease;
+
+}

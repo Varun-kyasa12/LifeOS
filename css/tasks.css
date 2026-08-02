@@ -1,0 +1,382 @@
+/* ==========================================
+   TASK MANAGEMENT
+   LifeOS v1.0
+========================================== */
+
+
+/* ==========================================
+   Task Page Container
+========================================== */
+
+#tasks{
+    display:flex;
+    flex-direction:column;
+    gap:32px;
+}
+
+
+/* ==========================================
+   Page Header
+========================================== */
+
+.page-header h1{
+
+    font-size:36px;
+    font-weight:700;
+
+    margin-bottom:8px;
+
+}
+
+.page-header p{
+
+    color:var(--text-light);
+
+    font-size:16px;
+
+}
+
+
+/* ==========================================
+   Task Form
+========================================== */
+
+.task-form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:24px;
+
+}
+
+
+/* ==========================================
+   Form Row
+========================================== */
+
+.form-row{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+
+}
+
+
+/* ==========================================
+   Form Group
+========================================== */
+
+.form-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:8px;
+
+}
+
+.form-group label{
+
+    font-weight:600;
+
+    font-size:14px;
+
+    color:var(--text);
+
+}
+
+.form-group textarea{
+
+    resize:vertical;
+
+    min-height:120px;
+
+}
+
+
+/* ==========================================
+   Submit Button
+========================================== */
+
+.task-form .primary-btn{
+
+    width:220px;
+
+}
+
+
+/* ==========================================
+   Toolbar
+========================================== */
+
+.task-toolbar{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr 1fr;
+
+    gap:20px;
+
+}
+
+
+/* ==========================================
+   Task List
+========================================== */
+
+.task-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+
+/* ==========================================
+   Task Card
+========================================== */
+
+.task-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+
+/* ==========================================
+   Task Header
+========================================== */
+
+.task-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+    gap:20px;
+
+}
+
+.task-title{
+
+    font-size:22px;
+
+    font-weight:600;
+
+}
+
+.task-description{
+
+    color:var(--text-light);
+
+    line-height:1.6;
+
+}
+
+
+/* ==========================================
+   Task Meta
+========================================== */
+
+.task-meta{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:12px;
+
+}
+
+
+/* ==========================================
+   Badges
+========================================== */
+
+.badge{
+
+    padding:6px 12px;
+
+    border-radius:999px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+
+/* Priority */
+
+.priority-high{
+
+    background:#FEE2E2;
+
+    color:#DC2626;
+
+}
+
+.priority-medium{
+
+    background:#FEF3C7;
+
+    color:#D97706;
+
+}
+
+.priority-low{
+
+    background:#DCFCE7;
+
+    color:#15803D;
+
+}
+
+
+/* Category */
+
+.category{
+
+    background:#EFF6FF;
+
+    color:var(--primary);
+
+}
+
+
+/* Due Date */
+
+.due-date{
+
+    background:#F3F4F6;
+
+    color:var(--text);
+
+}
+
+
+/* ==========================================
+   Task Actions
+========================================== */
+
+.task-actions{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    gap:12px;
+
+}
+
+.task-actions button{
+
+    padding:10px 16px;
+
+    border-radius:8px;
+
+    transition:var(--transition);
+
+}
+
+.task-actions button:hover{
+
+    transform:translateY(-2px);
+
+}
+
+
+/* ==========================================
+   Empty State
+========================================== */
+
+.empty-state{
+
+    text-align:center;
+
+    padding:70px 30px;
+
+}
+
+.empty-state h2{
+
+    margin-bottom:10px;
+
+}
+
+.empty-state p{
+
+    color:var(--text-light);
+
+}
+
+
+/* ==========================================
+   Completed Task
+========================================== */
+
+.completed{
+
+    opacity:.7;
+
+}
+
+.completed .task-title{
+
+    text-decoration:line-through;
+
+}
+
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media(max-width:900px){
+
+    .form-row{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .task-toolbar{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .task-header{
+
+        flex-direction:column;
+
+    }
+
+    .task-actions{
+
+        justify-content:flex-start;
+
+    }
+
+    .task-form .primary-btn{
+
+        width:100%;
+
+    }
+
+}

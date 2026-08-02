@@ -1,0 +1,178 @@
+/* ==========================================
+   SIDEBAR
+   LifeOS v1.0
+========================================== */
+
+/* ==========================================
+   Sidebar Container
+========================================== */
+
+.sidebar{
+    background: var(--sidebar-bg);
+    color: #ffffff;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    padding: 32px 24px;
+
+    border-right: 1px solid rgba(255,255,255,0.08);
+}
+
+/* ==========================================
+   Logo
+========================================== */
+
+.logo{
+    margin-bottom: 40px;
+}
+
+.logo h1{
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    margin-bottom: 6px;
+}
+
+.logo p{
+    font-size: 14px;
+    color: #9CA3AF;
+    line-height: 1.5;
+}
+
+/* ==========================================
+   Navigation
+========================================== */
+
+.sidebar-menu{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    flex: 1;
+}
+
+/* ==========================================
+   Navigation Button
+========================================== */
+
+.nav-item{
+
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    padding: 14px 18px;
+
+    border-radius: var(--radius-md);
+
+    background: transparent;
+    color: #E5E7EB;
+
+    font-size: 15px;
+    font-weight: 500;
+
+    transition: var(--transition);
+}
+
+/* ==========================================
+   Navigation Icons
+========================================== */
+
+.nav-item svg{
+
+    width:20px;
+    height:20px;
+
+    flex-shrink:0;
+
+}
+
+/* ==========================================
+   Hover State
+========================================== */
+
+.nav-item:hover{
+
+    background: rgba(255,255,255,.08);
+
+    color:#ffffff;
+
+    transform: translateX(4px);
+
+}
+
+/* ==========================================
+   Active Navigation
+========================================== */
+
+.nav-item.active{
+
+    background: var(--primary);
+
+    color:#ffffff;
+
+    box-shadow: var(--shadow-sm);
+
+}
+
+/* ==========================================
+   Focus State
+========================================== */
+
+.nav-item:focus-visible{
+
+    outline:2px solid rgba(255,255,255,.5);
+
+    outline-offset:2px;
+
+}
+
+/* ==========================================
+   Sidebar Footer
+========================================== */
+
+.sidebar-footer{
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+    padding-top:24px;
+
+}
+
+.sidebar-footer p{
+
+    color:#D1D5DB;
+
+    font-size:13px;
+
+    line-height:1.6;
+
+    margin-bottom:12px;
+
+}
+
+.sidebar-footer span{
+
+    color:#9CA3AF;
+
+    font-size:12px;
+
+}
+
+/* ==========================================
+   Mobile
+========================================== */
+
+@media (max-width:900px){
+
+    .sidebar{
+
+        display:none;
+
+    }
+
+}

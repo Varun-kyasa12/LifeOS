@@ -1,0 +1,67 @@
+/* ==========================================
+   CARD
+========================================== */
+
+.card{
+
+    background:var(--card-bg);
+
+    border-radius:var(--radius-md);
+
+    box-shadow:var(--shadow-md);
+
+    padding:24px;
+
+}
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.primary-btn{
+
+    background:var(--primary);
+
+    color:white;
+
+    padding:14px 18px;
+
+    border-radius:10px;
+
+    transition:var(--transition);
+
+}
+
+.primary-btn:hover{
+
+    background:var(--primary-hover);
+
+}
+
+.secondary-btn{
+
+    background:#F3F4F6;
+
+    padding:14px 18px;
+
+    border-radius:10px;
+
+}
+
+/* ==========================================
+   INPUTS
+========================================== */
+
+input,
+textarea,
+select{
+
+    width:100%;
+
+    padding:14px;
+
+    border:1px solid var(--border);
+
+    border-radius:10px;
+
+}
